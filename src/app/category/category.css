@@ -1,0 +1,18 @@
+.category-card {
+  text-align: center;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 5px;
+  width: 150px;
+}
+
+.category-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.category-card h3 {
+  margin-top: 5px;
+  font-size: 16px;
+}
